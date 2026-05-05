@@ -1,0 +1,114 @@
+/* Global theme */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #0f0f0f;
+  color: #f5f5f5;
+  margin: 0;
+  padding: 0;
+}
+
+/* App container */
+.container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #181818;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(179,0,0,0.4);
+}
+
+/* Header */
+header {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #fff;
+  background: linear-gradient(90deg, #000, #b30000);
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.6);
+}
+
+/* Task form */
+.task-form {
+  display: flex;
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.task-form input, .task-form select {
+  flex: 1;
+  background: #2a2a2a;
+  border: 1px solid #444;
+  border-radius: 6px;
+  padding: 0.6rem;
+  color: #fff;
+}
+
+.task-form input:focus, .task-form select:focus {
+  border-color: #b30000;
+  outline: none;
+  box-shadow: 0 0 6px #b30000;
+}
+
+.task-form button {
+  background: #b30000;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.6rem 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.task-form button:hover {
+  background: #e60000;
+}
+
+/* Task cards */
+.task-card {
+  background: #1e1e1e;
+  border: 1px solid #b30000;
+  border-radius: 8px;
+  padding: 1rem;
+  margin: 1rem 0;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+}
+
+.task-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(179,0,0,0.6);
+}
+
+.task-card.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* Progress bar */
+.progress-container {
+  margin-top: 2rem;
+}
+
+.progress-bar {
+  height: 20px;
+  background: #333;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #b30000, #ff1a1a);
+  width: 0;
+  transition: width 0.4s ease;
+}
+
+.progress-text {
+  text-align: center;
+  margin-top: 0.5rem;
+  font-weight: bold;
+  color: #fff;
+}
